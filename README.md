@@ -14,7 +14,7 @@ I specialize in analytics and business intelligence, with experience supporting 
 ## 📊 Featured Projects
 
 ### 1. SQL Analytics Case Studies
-📁 Repository: `SQL_Live_Event_AnalyticsSQL_Live_Event_Analytics`  
+📁 Repository: `SQL_Live_Event_Analytics`  
 - Complex joins and KPI calculations  
 - Business-focused queries with explanations
 
