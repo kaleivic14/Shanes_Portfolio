@@ -19,12 +19,12 @@ I specialize in analytics and business intelligence, with experience supporting 
 - Business-focused queries with explanations
 
 ### 2. Python Data Analysis Projects
-📁 Repository: `python-analytics`  
+📁 Repository:  
 - Data cleaning, exploratory analysis, and insights  
 - pandas, visualizations, and clear narratives
 
 ### 3. Experimentation & Analysis
-📁 Repository: `experiments-analysis`  
+📁 Repository:   
 - A/B-style analyses and before/after studies  
 - Interpretation and communication of results
 
