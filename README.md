@@ -13,18 +13,18 @@ I specialize in analytics and business intelligence, with experience supporting 
 
 ## 📊 Featured Projects
 
-### 1. SQL Analytics Case Studies
+### 1. SQL Analytics
 📁 Repository: `SQL_Live_Event_Analytics`  
 - Complex joins and KPI calculations  
 - Business-focused queries with explanations
 
-### 2. Python Data Analysis Projects
-📁 Repository:  
+### 2. Python Projects
+📁 Repository: `Python_Snowflake_Data_Ingestion`
 - Data cleaning, exploratory analysis, and insights  
 - pandas, visualizations, and clear narratives
 
 ### 3. Experimentation & Analysis
-📁 Repository:   
+📁 Repository: [In Progress]
 - A/B-style analyses and before/after studies  
 - Interpretation and communication of results
 
